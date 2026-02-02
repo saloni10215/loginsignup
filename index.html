@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login & Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <input type="radio" name="tab" id="login" checked>
+    <input type="radio" name="tab" id="signup">
+
+    <div class="tabs">
+        <label for="login">Login</label>
+        <label for="signup">Sign Up</label>
+    </div>
+
+    <!-- Login Form -->
+    <div class="form login-form">
+        <input type="email" id="l-email" placeholder="Email">
+<input type="password" id="l-password" placeholder="Password">
+<button onclick="login()">Login</button>
+
+    </div>
+
+    <!-- Signup Form -->
+    <div class="form signup-form">
+        <input type="text" id="s-username" placeholder="Username">
+<input type="email" id="s-email" placeholder="Email">
+<input type="password" id="s-password" placeholder="Password">
+<button onclick="signup()">Sign Up</button>
+
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/appwrite@13.0.0"></script>
+<script src="app.js"></script>
+
+
+</body>
+</html>
